@@ -10,8 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=20261122" />
-  <link rel="stylesheet" href="project.css?v=20261122" />
+  <link rel="stylesheet" href="style.css?v=20261204" />
+  <link rel="stylesheet" href="project.css?v=20261204" />
 </head>
 <body>
 
@@ -45,20 +45,36 @@
         <p class="project-subtitle">Creating, designing and developing an app that helps to analyze and improve workspace ergonomics.<br /><br />
         ErgoScan is an iOS app that measures your workspace with AR and analyzes it with AI, so you can fix your setup yourself. No expert, no cost.</p>
       </div>
-      <div class="project-meta">
-        <div class="meta-group">
-          <p class="meta-label">Year</p>
-          <p class="meta-value">2026</p>
+      <div class="project-meta project-meta--2col">
+        <div class="meta-col">
+          <div class="meta-group">
+            <p class="meta-label">Year</p>
+            <p class="meta-value">2026</p>
+          </div>
+          <div class="meta-group">
+            <p class="meta-label">Disciplines</p>
+            <ul class="meta-list">
+              <li>Research</li>
+              <li>UX/UI Design</li>
+              <li>Motion Design</li>
+              <li>Interaction Design</li>
+              <li>SwiftUI Development</li>
+            </ul>
+          </div>
         </div>
-        <div class="meta-group">
-          <p class="meta-label">Disciplines</p>
-          <ul class="meta-list">
-            <li>Research</li>
-            <li>UX/UI Design</li>
-            <li>Motion Design</li>
-            <li>Interaction Design</li>
-            <li>SwiftUI Development</li>
-          </ul>
+        <div class="meta-col">
+          <div class="meta-group">
+            <p class="meta-label">Team</p>
+            <p class="meta-value">Team of 2 people with <span class="nowrap">Suji Shin</span></p>
+          </div>
+          <div class="meta-group">
+            <p class="meta-label">Role</p>
+            <ul class="meta-list">
+              <li>UX/UI Designer</li>
+              <li>SwiftUI Developer</li>
+              <li>Motion Designer</li>
+            </ul>
+          </div>
         </div>
       </div>
     </div>
@@ -120,27 +136,31 @@
         <div class="case-intro">
           <h2 class="project-section-label">Measuring with AR</h2>
         </div>
-        <p class="project-body-text">The scan walks through viewing height, monitor distance and keyboard position, then a quick assessment adds what the camera can't see: how the wrists sit while typing and using the mouse.</p>
+        <p class="project-body-text">The scan walks through screen height, eye level, monitor distance and keyboard position, then a quick assessment adds what the camera can't see: how the wrists sit while typing and using the mouse.</p>
       </div>
-      <div class="screen-row screen-row--5">
+      <div class="screen-row screen-row--6">
         <figure class="screen">
-          <img src="img/ergoscan/flow-1.webp" alt="Measure Workspace start screen with live camera preview" loading="lazy">
+          <div class="phone-frame"><img src="img/ergoscan/flow-1.webp" alt="Measure Workspace start screen: live camera view of the desk with “Surface Detected”" loading="lazy"></div>
           <figcaption class="screen-label">Start</figcaption>
         </figure>
         <figure class="screen">
-          <img src="img/ergoscan/flow-2.webp" alt="AR measurement of viewing height" loading="lazy">
-          <figcaption class="screen-label">Step 1 · Viewing Height</figcaption>
+          <div class="phone-frame"><img src="img/ergoscan/flow-2.webp" alt="Step 1, Screen Height: aiming the crosshair at the top edge of the screen" loading="lazy"></div>
+          <figcaption class="screen-label">Step 1 · Screen Height</figcaption>
         </figure>
         <figure class="screen">
-          <img src="img/ergoscan/flow-3.webp" alt="AR measurement of monitor distance" loading="lazy">
-          <figcaption class="screen-label">Step 2 · Monitor Distance</figcaption>
+          <div class="phone-frame"><img src="img/ergoscan/flow-3.webp" alt="Step 2, Eye Level: aiming straight ahead at eye level" loading="lazy"></div>
+          <figcaption class="screen-label">Step 2 · Eye Level</figcaption>
         </figure>
         <figure class="screen">
-          <img src="img/ergoscan/flow-4.webp" alt="AR measurement of keyboard position" loading="lazy">
-          <figcaption class="screen-label">Step 3 · Keyboard Position</figcaption>
+          <div class="phone-frame"><img src="img/ergoscan/flow-4.webp" alt="Step 3, Monitor Distance: measuring from the monitor base to the front edge of the desk" loading="lazy"></div>
+          <figcaption class="screen-label">Step 3 · Monitor Distance</figcaption>
         </figure>
         <figure class="screen">
-          <img src="img/ergoscan/flow-5.webp" alt="Quick assessment questions about wrist posture" loading="lazy">
+          <div class="phone-frame"><img src="img/ergoscan/flow-5.webp" alt="Step 4, Keyboard Position: measuring from the keyboard to the desk edge" loading="lazy"></div>
+          <figcaption class="screen-label">Step 4 · Keyboard Position</figcaption>
+        </figure>
+        <figure class="screen">
+          <div class="phone-frame"><img src="img/ergoscan/flow-6.webp" alt="Quick Assessment: questions about wrist position while typing and using the mouse" loading="lazy"></div>
           <figcaption class="screen-label">Quick Assessment</figcaption>
         </figure>
       </div>
@@ -290,8 +310,8 @@
     <div class="footer-copy">© 2026 Diana Amriyeva. All rights reserved.</div>
   </footer>
 
-  <script src="project.js?v=20261122"></script>
+  <script src="project.js?v=20261204"></script>
 
-  <script src="nav.js?v=20261122"></script>
+  <script src="nav.js?v=20261204"></script>
 </body>
 </html>
