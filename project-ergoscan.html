@@ -10,8 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=20261204b" />
-  <link rel="stylesheet" href="project.css?v=20261204b" />
+  <link rel="stylesheet" href="style.css?v=20261204c" />
+  <link rel="stylesheet" href="project.css?v=20261204c" />
 </head>
 <body>
 
@@ -200,10 +200,7 @@
           <img src="img/ergoscan/measure-1.webp" alt="First version: free tapping to place points inside a small camera viewport" loading="lazy">
         </figure>
           </div>
-          <ul class="compare-notes compare-notes--before">
-            <li>Free tap to place points</li>
-            <li>Viewport too small to aim precisely</li>
-          </ul>
+          <p class="compare-text">Free tap to place points on a small camera view. During the in-class showcase, testers weren’t sure where to tap and couldn’t aim precisely.</p>
         </div>
         <div class="compare-arrow" aria-hidden="true">→</div>
         <div class="compare-col compare-col--wide">
@@ -211,17 +208,13 @@
           <div class="screen-row">
         <figure class="screen screen--video">
           <div class="phone-frame">
-            <video src="img/ergoscan/measuring.mp4" poster="img/ergoscan/measuring-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording: aiming the crosshair and tapping + to measure viewing height, monitor distance and keyboard position"></video>
+            <video src="img/ergoscan/measuring.mp4?v=2" poster="img/ergoscan/measuring-poster.jpg?v=2" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording: aiming the crosshair on the full-screen camera and tapping + to place measurement points"></video>
           </div>
         </figure>
           </div>
-          <ul class="compare-notes">
-            <li>Aim with a crosshair, tap + to place points</li>
-            <li>Full-screen camera</li>
-          </ul>
+          <p class="compare-text">A crosshair and a plus button on a full-screen camera. People already know this from iPhone’s Measure app, so there’s nothing new to learn and fewer misplaced points.</p>
         </div>
       </div>
-      <p class="project-body-text case-outcome">Switched to a crosshair + plus button pattern and expanded the camera to full screen. Users already know this from iPhone's Measure app, so there is no learning curve and fewer misplaced points.</p>
     </section>
 
     <!-- ── 05 ITERATION: ANALYSIS ── -->
@@ -241,11 +234,7 @@
           <img src="img/ergoscan/analysis-before.webp" alt="Earlier analysis screen: a score of 45 followed by a flat overview list of raw measurements" loading="lazy">
         </figure>
           </div>
-          <ul class="compare-notes compare-notes--before">
-            <li>Colour based on brand, not status</li>
-            <li>Incorrect grouping</li>
-            <li>Too much text per card</li>
-          </ul>
+          <p class="compare-text">The results were split into three lists: overview, recommendations and health risks. To understand one problem, you had to read about it in three places.</p>
         </div>
         <div class="compare-arrow" aria-hidden="true">→</div>
         <div class="compare-col">
@@ -253,15 +242,11 @@
           <div class="screen-row">
         <figure class="screen screen--video">
           <div class="phone-frame">
-            <video src="img/ergoscan/analysis.mp4" poster="img/ergoscan/analysis-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording of the redesigned analysis screen: score ring, Needs Improvement and Good Setup groups"></video>
+            <video src="img/ergoscan/analysis.mp4?v=2" poster="img/ergoscan/analysis-poster.jpg?v=2" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording of the redesigned analysis: score, then one card per measurement with the problem, a fix and why it matters"></video>
           </div>
         </figure>
           </div>
-          <ul class="compare-notes">
-            <li>Score at a glance with semantic colour</li>
-            <li>Needs Improvement surfaces first</li>
-            <li>All info for one measurement in one card</li>
-          </ul>
+          <p class="compare-text">Each measurement lives in one card, with the problem, a specific fix and why it matters. What needs fixing comes first.</p>
         </div>
       </div>
       <p class="project-body-text case-outcome">Replaced brand colours with semantic colour: green, yellow, and red map directly to good, fair, and poor. Results are grouped into Needs Improvement and Good Setup. Qualitative labels replace raw numbers. Good states show only a short confirmation. Detail appears only where action is needed.</p>
@@ -277,15 +262,15 @@
       </div>
       <div class="screen-row screen-row--3">
         <figure class="screen">
-          <div class="phone-frame"><img src="img/ergoscan/result-score.webp" alt="Analysis screen with a score of 65, Fair setup, and the items that need improvement" loading="lazy"></div>
+          <div class="phone-frame"><img src="img/ergoscan/result-score.webp?v=2" alt="Analysis Complete: score of 56, Poor setup, with Viewing Height and Monitor Distance under Needs Improvement" loading="lazy"></div>
           <figcaption class="screen-label">Score &amp; Needs Improvement</figcaption>
         </figure>
         <figure class="screen">
-          <div class="phone-frame"><img src="img/ergoscan/result-saved.webp" alt="Analysis saved confirmation sheet with a View in History button" loading="lazy"></div>
+          <div class="phone-frame"><img src="img/ergoscan/result-saved.webp?v=2" alt="Analysis saved confirmation sheet with a View in History button" loading="lazy"></div>
           <figcaption class="screen-label">Analysis Saved</figcaption>
         </figure>
         <figure class="screen">
-          <div class="phone-frame"><img src="img/ergoscan/result-history.webp" alt="History screen listing past scans with colour-coded scores" loading="lazy"></div>
+          <div class="phone-frame"><img src="img/ergoscan/result-history.webp?v=2" alt="History screen listing past scans with colour-coded scores: 56, 78, 75, 82 and 73" loading="lazy"></div>
           <figcaption class="screen-label">Analysis History</figcaption>
         </figure>
       </div>
@@ -327,8 +312,8 @@
     <div class="footer-copy">© 2026 Diana Amriyeva. All rights reserved.</div>
   </footer>
 
-  <script src="project.js?v=20261204b"></script>
+  <script src="project.js?v=20261204c"></script>
 
-  <script src="nav.js?v=20261204b"></script>
+  <script src="nav.js?v=20261204c"></script>
 </body>
 </html>
