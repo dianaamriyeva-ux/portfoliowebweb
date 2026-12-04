@@ -10,8 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=20261204" />
-  <link rel="stylesheet" href="project.css?v=20261204" />
+  <link rel="stylesheet" href="style.css?v=20261204b" />
+  <link rel="stylesheet" href="project.css?v=20261204b" />
 </head>
 <body>
 
@@ -36,7 +36,7 @@
     </button>
   </nav>
 
-  <main class="project-main">
+  <main class="project-main case-study">
 
     <!-- ── HERO ── -->
     <div class="project-hero reveal">
@@ -45,36 +45,23 @@
         <p class="project-subtitle">Creating, designing and developing an app that helps to analyze and improve workspace ergonomics.<br /><br />
         ErgoScan is an iOS app that measures your workspace with AR and analyzes it with AI, so you can fix your setup yourself. No expert, no cost.</p>
       </div>
-      <div class="project-meta project-meta--2col">
-        <div class="meta-col">
-          <div class="meta-group">
-            <p class="meta-label">Year</p>
-            <p class="meta-value">2026</p>
-          </div>
-          <div class="meta-group">
-            <p class="meta-label">Disciplines</p>
-            <ul class="meta-list">
-              <li>Research</li>
-              <li>UX/UI Design</li>
-              <li>Motion Design</li>
-              <li>Interaction Design</li>
-              <li>SwiftUI Development</li>
-            </ul>
-          </div>
+      <!-- Role, Year, Team: one column on desktop; on phones Role sits left, Year + Team right -->
+      <div class="project-meta project-meta--stack">
+        <div class="meta-group meta-role">
+          <p class="meta-label">Role</p>
+          <ul class="meta-list">
+            <li>UX/UI Designer</li>
+            <li>SwiftUI Developer</li>
+            <li>Motion Designer</li>
+          </ul>
         </div>
-        <div class="meta-col">
-          <div class="meta-group">
-            <p class="meta-label">Team</p>
-            <p class="meta-value">Team of 2 people with <span class="nowrap">Suji Shin</span></p>
-          </div>
-          <div class="meta-group">
-            <p class="meta-label">Role</p>
-            <ul class="meta-list">
-              <li>UX/UI Designer</li>
-              <li>SwiftUI Developer</li>
-              <li>Motion Designer</li>
-            </ul>
-          </div>
+        <div class="meta-group meta-year">
+          <p class="meta-label">Year</p>
+          <p class="meta-value">2026</p>
+        </div>
+        <div class="meta-group meta-team">
+          <p class="meta-label">Team</p>
+          <p class="meta-value">Team of 2 people with <span class="nowrap">Suji Shin</span></p>
         </div>
       </div>
     </div>
@@ -121,6 +108,36 @@
         <h2 class="project-section-label">Process</h2>
       </div>
       <p class="project-body-text">ErgoScan measures the workspace with AR and analyzes it with AI. The whole flow is built around one idea: give people a clear answer about their own setup and the next step to fix it, without an expert and without cost.</p>
+    </section>
+
+    <section class="project-section process-section reveal">
+      <ol class="process-grid">
+        <li class="process-step">
+          <span class="barrier-num">01</span>
+          <h3 class="process-title">Concept &amp; UX flow</h3>
+          <p>We set the flow first: measure, AI analysis, history. Then ergonomic research told us what to measure and what a good setup looks like, and we added a quick assessment step.</p>
+        </li>
+        <li class="process-step">
+          <span class="barrier-num">02</span>
+          <h3 class="process-title">Lo-fi &amp; design system</h3>
+          <p>Lo-fi sketches first, then a design system to build the prototype on, and we kept refining it through testing.</p>
+        </li>
+        <li class="process-step">
+          <span class="barrier-num">03</span>
+          <h3 class="process-title">Building it</h3>
+          <p>The front end was built in Xcode with SwiftUI and ARKit, with Claude helping on the code.</p>
+        </li>
+        <li class="process-step">
+          <span class="barrier-num">04</span>
+          <h3 class="process-title">User testing</h3>
+          <p>Two rounds: classmates at an in-class showcase, then our year-end show, where about 20 visitors tried the app and 5 of them filled out a survey.</p>
+        </li>
+        <li class="process-step">
+          <span class="barrier-num">05</span>
+          <h3 class="process-title">Iterations</h3>
+          <p>After conducting the user testing, we were able to define the main errors and other weak points that we need to work on. So we did multiple rounds of iterations to perfect the design and the user experience.</p>
+        </li>
+      </ol>
     </section>
 
     <section class="project-section reveal">
@@ -310,8 +327,8 @@
     <div class="footer-copy">© 2026 Diana Amriyeva. All rights reserved.</div>
   </footer>
 
-  <script src="project.js?v=20261204"></script>
+  <script src="project.js?v=20261204b"></script>
 
-  <script src="nav.js?v=20261204"></script>
+  <script src="nav.js?v=20261204b"></script>
 </body>
 </html>
