@@ -516,6 +516,73 @@ nav { background: #000; }
   color: var(--ergo);
 }
 
+/* ── TRY THE BETA ── */
+.btn-beta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 28px;
+  padding: 13px 26px;
+  border: 1px solid var(--fg);
+  border-radius: 999px;
+  color: var(--fg);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  transition: background 0.25s, color 0.25s;
+}
+.btn-beta:hover { background: var(--fg); color: #000; }
+
+#beta { scroll-margin-top: 120px; }
+.beta-card {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 40px;
+  border: 1px solid #1f1f1f;
+  border-radius: 20px;
+  background: #070707;
+}
+.beta-qr {
+  width: 200px; height: 200px;
+  flex-shrink: 0;
+  padding: 14px;                /* white quiet zone so phones can read it */
+  background: #fff;
+  border-radius: 14px;
+  image-rendering: pixelated;  /* keep the squares crisp */
+}
+.beta-info { display: flex; flex-direction: column; gap: 18px; }
+.beta-title {
+  font-size: clamp(20px, 2vw, 26px);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.beta-steps {
+  margin: 0;
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+.beta-steps li::marker { color: var(--ergo); font-weight: 500; }
+.beta-link {
+  color: var(--ergo);
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(139, 140, 246, 0.4);
+  align-self: flex-start;
+  padding-bottom: 2px;
+  word-break: break-all;
+}
+.beta-link:hover { border-bottom-color: var(--ergo); }
+
 /* ── BOTTOM NAV ── */
 .project-bottom-nav {
   display: flex;
@@ -572,6 +639,8 @@ footer { padding: 0 var(--pad-x) 52px; }
   .case-study .case-split { grid-template-columns: 1fr; gap: 16px; }
   .case-study .case-split .project-section-label { text-align: left; padding-right: 0; }
   .case-study .case-split .project-body-text { padding-left: 20px; }
+  .beta-card { flex-direction: column; align-items: flex-start; gap: 28px; padding: 28px 24px; }
+  .beta-qr { width: 170px; height: 170px; }
   .project-meta--stack {
     display: grid;
     grid-template-columns: 1fr 1fr;
