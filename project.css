@@ -61,6 +61,11 @@ nav { background: #000; }
 }
 .meta-list { list-style: none; display: flex; flex-direction: column; gap: 5px; }
 
+/* two meta columns side by side (Year + Disciplines | Team + Role) */
+.project-meta--2col { flex-direction: row; gap: 56px; }
+.meta-col { display: flex; flex-direction: column; gap: 28px; max-width: 220px; }
+.nowrap { white-space: nowrap; }
+
 /* ── COVER ── */
 .project-cover {
   width: 100%;
@@ -240,7 +245,7 @@ nav { background: #000; }
 }
 
 /* phone screens — every phone on the page shares one width */
-.project-main { --phone-w: clamp(120px, 16vw, 232px); }
+.project-main { --phone-w: clamp(110px, 13.4vw, 200px); }
 
 .screen-row {
   display: flex;
@@ -263,6 +268,7 @@ nav { background: #000; }
   filter: drop-shadow(0 24px 40px rgba(139, 140, 246, 0.12));
 }
 .screen-row--3 { gap: clamp(16px, 5vw, 80px); }
+.screen-row--6 { gap: clamp(10px, 1.6vw, 28px); }
 
 /* includes the magnifier bubble: the phone itself is 80.2% of this image,
    so widen the figure until the phone matches the others            */
@@ -472,6 +478,8 @@ footer { padding: 0 var(--pad-x) 52px; }
   .project-main { padding: 100px var(--pad-x-sm) 0; }
   .project-hero { grid-template-columns: 1fr; gap: 40px; }
   .project-meta { flex-direction: row; flex-wrap: wrap; gap: 28px 48px; }
+  .project-meta--2col { flex-wrap: nowrap; gap: 24px; }
+  .meta-col { flex: 1 1 0; max-width: none; }
   footer { padding: 0 var(--pad-x-sm) 40px; }
   .footer-grid { grid-template-columns: 1fr; gap: 28px; margin-bottom: 48px; }
   .footer-right { align-items: flex-start; }
@@ -493,7 +501,7 @@ footer { padding: 0 var(--pad-x) 52px; }
   .compare--even { grid-template-columns: 1fr; }
 
   /* rows wider than the screen: swipe sideways instead of shrinking */
-  .screen-row--5,
+  .screen-row--6,
   .screen-row--3 {
     justify-content: flex-start;
     overflow-x: auto;
@@ -502,9 +510,9 @@ footer { padding: 0 var(--pad-x) 52px; }
     padding: 0 var(--pad-x-sm) 12px;
     scrollbar-width: none;
   }
-  .screen-row--5::-webkit-scrollbar,
+  .screen-row--6::-webkit-scrollbar,
   .screen-row--3::-webkit-scrollbar { display: none; }
-  .screen-row--5 .screen,
+  .screen-row--6 .screen,
   .screen-row--3 .screen { scroll-snap-align: center; }
 }
 @media (max-width: 600px) {
