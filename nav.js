@@ -16,8 +16,23 @@
     try { history.replaceState(null, '', path); } catch (e) {}
   }
 
-  function smoothTo(el) {
-    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  /* images above the target can load mid-scroll and push it down,
+     so after the scroll settles, re-aim until it lands (max 3 tries) */
+  function smoothTo(el, tries = 3) {
+    if (!el) return;
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    let timer;
+    const settle = () => {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        window.removeEventListener('scroll', settle);
+        const margin = parseFloat(getComputedStyle(el).scrollMarginTop) || 0;
+        const off = el.getBoundingClientRect().top - margin;
+        const atBottom = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+        if (Math.abs(off) > 4 && !atBottom && tries > 1) smoothTo(el, tries - 1);
+      }, 150);
+    };
+    window.addEventListener('scroll', settle);
   }
 
   /* ── tidy the address bar on load ── */
@@ -42,10 +57,10 @@
     if (!link) return;
     const href = link.getAttribute('href');
 
-    /* contact: scroll to the footer of whichever page you're on */
-    if (href === '#contact') {
-      e.preventDefault();
-      smoothTo(document.getElementById('contact'));
+    /* in-page links (#contact, #beta…): scroll there, keep the URL clean */
+    if (href && href.startsWith('#') && href.length > 1) {
+      const target = document.getElementById(href.slice(1));
+      if (target) { e.preventDefault(); smoothTo(target); }
       return;
     }
 
