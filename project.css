@@ -66,6 +66,9 @@ nav { background: #000; }
 .meta-col { display: flex; flex-direction: column; gap: 28px; max-width: 220px; }
 .nowrap { white-space: nowrap; }
 
+/* ErgoScan: Role, Year, Team in one column */
+.project-meta--stack { max-width: 240px; }
+
 /* ── COVER ── */
 .project-cover {
   width: 100%;
@@ -209,6 +212,68 @@ nav { background: #000; }
   letter-spacing: 0.06em;
   opacity: 0.45;
   margin-bottom: 24px;
+}
+
+/* ── ErgoScan case study: centred titles and text ── */
+.case-study .project-section-label,
+.case-study .case-step,
+.case-study .case-kicker { text-align: center; }
+.case-study .case-split {
+  grid-template-columns: 1fr;
+  justify-items: center;
+  text-align: center;
+  gap: 20px;
+}
+.case-study .case-split .project-section-label { max-width: 760px; }
+.case-study .project-body-text { margin-left: auto; margin-right: auto; text-align: center; }
+.case-study .case-outcome {
+  margin: 56px auto 0;
+  padding: 24px 0 0;
+  border-left: none;
+  border-top: 1px solid var(--ergo);
+  max-width: 680px;
+  text-align: center;
+}
+.case-study .barrier { text-align: center; align-items: center; }
+.case-study .feedback { margin: 0 auto; }
+
+/* process: five numbered steps, sitting close under the Process intro */
+.process-section { margin-top: -40px; }
+.process-grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  margin: 0; padding: 0;
+}
+.process-step {
+  border: 1px solid #1f1f1f;
+  border-radius: 20px;
+  background: #070707;
+  padding: 28px 22px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+}
+.process-title {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.35;
+}
+.process-step p {
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.7;
+  letter-spacing: 0.02em;
+  opacity: 0.8;
+}
+@media (max-width: 1200px) {
+  .process-grid { grid-template-columns: repeat(6, 1fr); }
+  .process-step { grid-column: span 2; }
+  .process-step:nth-child(4) { grid-column: 2 / span 2; }   /* centre the last two */
 }
 
 /* light diagram on the black page */
@@ -480,6 +545,19 @@ footer { padding: 0 var(--pad-x) 52px; }
   .project-meta { flex-direction: row; flex-wrap: wrap; gap: 28px 48px; }
   .project-meta--2col { flex-wrap: nowrap; gap: 24px; }
   .meta-col { flex: 1 1 0; max-width: none; }
+  .project-meta--stack {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "role year" "role team";
+    gap: 28px 24px;
+    max-width: none;
+  }
+  .meta-role { grid-area: role; }
+  .meta-year { grid-area: year; }
+  .meta-team { grid-area: team; }
+  .process-grid { grid-template-columns: 1fr; gap: 14px; }
+  .process-step,
+  .process-step:nth-child(4) { grid-column: auto; }
   footer { padding: 0 var(--pad-x-sm) 40px; }
   .footer-grid { grid-template-columns: 1fr; gap: 28px; margin-bottom: 48px; }
   .footer-right { align-items: flex-start; }
