@@ -10,8 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=20261207b" />
-  <link rel="stylesheet" href="project.css?v=20261207b" />
+  <link rel="stylesheet" href="style.css?v=20261208" />
+  <link rel="stylesheet" href="project.css?v=20261208" />
 </head>
 <body>
 
@@ -57,10 +57,22 @@
       </div>
     </div>
 
-    <!-- Emil's site as one merged screenshot (img/project-2/emil-site-full.webp),
-         each note sits beside its section: --top is where that section starts -->
-    <div class="stitch reveal">
-      <img class="stitch-img" src="img/project-2/emil-site-full.webp?v=2" alt="Full-page screenshot of Emil Amriev’s photography website" width="2000" height="4543">
+    <!-- Emil's live site, embedded in a browser frame.
+         The merged screenshot below is the backup: it shows until the live
+         site has loaded, and stays if the site can't be reached.
+         Notes: --top is where each section starts in the screenshot. -->
+    <div class="stitch reveal" id="emilSite">
+      <div class="site-frame">
+        <div class="site-bar">
+          <span class="site-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="site-url">dianaamriyeva-ux.github.io/emilwebsite</span>
+          <a class="site-open" href="https://dianaamriyeva-ux.github.io/emilwebsite/index.html" target="_blank" rel="noopener">Open site <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="site-viewport">
+          <img class="stitch-img" src="img/project-2/emil-site-full.webp?v=2" alt="Full-page screenshot of Emil Amriev’s photography website" width="2000" height="4543">
+          <iframe class="site-live" title="Emil Amriev’s photography website (live)" data-src="https://dianaamriyeva-ux.github.io/emilwebsite/index.html" loading="lazy" tabindex="-1"></iframe>
+        </div>
+      </div>
       <ol class="stitch-notes">
         <li class="stitch-note" style="--top: 0.0%"><span class="stitch-num">01</span><strong>Hero section</strong>The name is set large in wide-spaced capitals, with a horizontal strip of photographs underneath. Each photo carries a short caption with the shoot and publication.</li>
         <li class="stitch-note" style="--top: 25.09%"><span class="stitch-num">02</span><strong>Statement</strong>One line in generous white space: “From personal stories to international advertising campaigns.” It gives the work room to breathe before the services.</li>
@@ -92,8 +104,8 @@
     <div class="footer-copy">© 2026 Diana Amriyeva. All rights reserved.</div>
   </footer>
 
-  <script src="project.js?v=20261207b"></script>
+  <script src="project.js?v=20261208"></script>
 
-  <script src="nav.js?v=20261207b"></script>
+  <script src="nav.js?v=20261208"></script>
 </body>
 </html>
