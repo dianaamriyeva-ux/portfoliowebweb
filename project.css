@@ -710,7 +710,8 @@ footer { padding: 0 var(--pad-x) 52px; }
   .stitch { grid-template-columns: 1fr; gap: 32px; }
   .stitch-note { position: static; padding: 20px 0; border-top: 1px solid #1f1f1f; }
   .stitch-note:first-child { border-top: none; padding-top: 0; }
-  .stitch.is-live .site-viewport { height: 72vh; }
+  .stitch.is-live .site-viewport { height: 88vh; }
+  .stitch.is-live .site-frame { position: static; }   /* no sticking on phones: notes follow below */
   .stitch.is-live .stitch-notes { gap: 0; }
   .case-split { grid-template-columns: 1fr; }
   .barrier-grid { grid-template-columns: 1fr; gap: 14px; }
