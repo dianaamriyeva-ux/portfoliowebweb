@@ -582,6 +582,7 @@ nav { background: #000; }
   word-break: break-all;
 }
 .beta-link:hover { border-bottom-color: var(--ergo); }
+.btn-testflight { margin-top: 6px; align-self: flex-start; }
 
 /* ── BOTTOM NAV ── */
 .project-bottom-nav {
