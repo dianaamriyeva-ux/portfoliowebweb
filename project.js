@@ -85,3 +85,46 @@
   }, { threshold: 0.25 });
   vids.forEach(v => { v.muted = true; io.observe(v); });
 })();
+
+
+
+/* ── Live website embed (project 2) ──
+   Check the site can be reached, then load it in the frame. The screenshot
+   stays visible until the page has loaded, and remains if it never does.
+   On wide screens the site renders at desktop width (1440px) and is scaled
+   down to fit; on phones it shows its own mobile layout.               */
+(function () {
+  const wrap = document.getElementById('emilSite');
+  if (!wrap) return;
+  const frame = wrap.querySelector('iframe.site-live');
+  const view  = wrap.querySelector('.site-viewport');
+  const url   = frame.dataset.src;
+  const DESKTOP = 1440;
+
+  function fit() {
+    const w = view.clientWidth, h = view.clientHeight;
+    const scale = w >= 700 ? w / DESKTOP : 1;
+    frame.style.width  = (w / scale) + 'px';
+    frame.style.height = (h / scale) + 'px';
+    frame.style.transform = 'scale(' + scale + ')';
+  }
+
+  let done = false;
+  const giveUp = setTimeout(() => { done = true; frame.remove(); }, 12000);
+
+  fetch(url, { mode: 'no-cors', cache: 'no-store' })
+    .then(() => {
+      if (done) return;
+      frame.addEventListener('load', () => {
+        if (done) return;
+        clearTimeout(giveUp);
+        wrap.classList.add('is-live');
+        fit();
+      }, { once: true });
+      frame.loading = 'eager';
+      frame.src = url;
+    })
+    .catch(() => { clearTimeout(giveUp); done = true; frame.remove(); });
+
+  new ResizeObserver(() => { if (wrap.classList.contains('is-live')) fit(); }).observe(view);
+})();

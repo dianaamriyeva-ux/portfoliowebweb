@@ -584,6 +584,52 @@ nav { background: #000; }
 .beta-link:hover { border-bottom-color: var(--ergo); }
 .btn-testflight { margin-top: 6px; align-self: flex-start; }
 
+/* ── LIVE SITE EMBED (project 2) ── */
+.site-frame {
+  border: 1px solid #222;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #111;
+  min-width: 0;
+  align-self: start;        /* don't stretch to the height of the notes */
+}
+.stitch.is-live .site-frame { position: sticky; top: 100px; }
+.site-bar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 14px;
+  background: #151515;
+  border-bottom: 1px solid #222;
+  font-size: 12px;
+  letter-spacing: 0.02em;
+}
+.site-dots { display: flex; gap: 6px; }
+.site-dots i { width: 10px; height: 10px; border-radius: 50%; background: #333; display: block; }
+.site-url {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: #0b0b0b;
+  opacity: 0.6;
+  text-align: center;
+}
+.site-open { color: var(--fg); text-decoration: none; opacity: 0.7; white-space: nowrap; }
+.site-open:hover { opacity: 1; }
+.site-viewport { position: relative; overflow: hidden; }
+.site-live { display: none; border: 0; transform-origin: 0 0; background: #fff; }
+
+/* once the live site has loaded: a scrollable window instead of the screenshot */
+.stitch.is-live .site-viewport { height: min(78vh, 820px); }
+.stitch.is-live .stitch-img { display: none; }
+.stitch.is-live .site-live { display: block; position: absolute; top: 0; left: 0; }
+.stitch.is-live .stitch-notes { display: flex; flex-direction: column; gap: 26px; }
+.stitch.is-live .stitch-note { position: static; }
+
 /* ── BOTTOM NAV ── */
 .project-bottom-nav {
   display: flex;
@@ -664,6 +710,8 @@ footer { padding: 0 var(--pad-x) 52px; }
   .stitch { grid-template-columns: 1fr; gap: 32px; }
   .stitch-note { position: static; padding: 20px 0; border-top: 1px solid #1f1f1f; }
   .stitch-note:first-child { border-top: none; padding-top: 0; }
+  .stitch.is-live .site-viewport { height: 72vh; }
+  .stitch.is-live .stitch-notes { gap: 0; }
   .case-split { grid-template-columns: 1fr; }
   .barrier-grid { grid-template-columns: 1fr; gap: 14px; }
   .barrier { gap: 28px; }
