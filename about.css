@@ -150,6 +150,37 @@
 .contact-title { text-align: left; }
 
 /* ─────────────────────────────────────────
+   WHEN I'M NOT DESIGNING
+───────────────────────────────────────── */
+.offduty { margin-top: 140px; }
+.offduty-lead {
+  margin: 10px 0 40px;
+  font-size: 16px;
+  font-weight: 300;
+  letter-spacing: 0.02em;
+  opacity: 0.7;
+}
+.offduty-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.offduty-item { margin: 0; display: flex; flex-direction: column; gap: 16px; }
+.offduty-item img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  filter: grayscale(100%);
+}
+.offduty-item figcaption {
+  font-size: 15px;
+  font-weight: 300;
+  letter-spacing: 0.03em;
+}
+
+/* ─────────────────────────────────────────
    RESPONSIVE
 ───────────────────────────────────────── */
 @media (max-width: 900px) {
@@ -166,6 +197,8 @@
 
   .cv-section { grid-template-columns: 1fr; gap: 28px; margin-top: 80px; }
   .cv-section > .services-title { position: static; }
+  .offduty { margin-top: 90px; }
+  .offduty-grid { grid-template-columns: 1fr; gap: 32px; }
 }
 
 @media (max-width: 600px) {
