@@ -167,3 +167,13 @@
   }, 950);
   setTop();
 })();
+
+
+/* ── Blur behind the nav once the page is scrolled ── */
+(function () {
+  const nav = document.querySelector('nav');
+  if (!nav) return;
+  const set = () => nav.classList.toggle('nav-scrolled', scrollY > 10);
+  set();
+  addEventListener('scroll', set, { passive: true });
+})();

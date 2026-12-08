@@ -79,6 +79,12 @@ nav {
   align-items: center;
   justify-content: space-between;
   padding: 24px var(--pad-x);
+  transition: backdrop-filter 0.3s ease, -webkit-backdrop-filter 0.3s ease;
+}
+/* once you scroll: no colour, just blur whatever passes underneath */
+nav.nav-scrolled {
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
 }
 
 .logo {
