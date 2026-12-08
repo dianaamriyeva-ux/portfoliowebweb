@@ -79,13 +79,13 @@
 
 
 /* ═══════════════════════════════════════════════
-   PAGE LOADER — black screen with a blinking cursor
+   PAGE LOADER — black screen with the logo's A turning in quarter steps
    Fades out when a page is ready, and fades back in before
    leaving for another page on the site. The home page keeps
    its own typing intro, so only the "leaving" fade runs there.
 ═══════════════════════════════════════════════ */
 (function () {
-  const HOLD = 450;   /* ms the cursor blinks before fading out */
+  const HOLD = 800;   /* ms the A turns before fading out (shows a few positions) */
   const FADE = 600;   /* matches the CSS transition */
   let loader = document.getElementById('pageLoader');
 
@@ -120,7 +120,7 @@
     if (!loader) {
       loader = document.createElement('div');
       loader.className = 'page-loader is-hidden';
-      loader.innerHTML = '<span class="loader-cursor">|</span>';
+      loader.innerHTML = '<span class="loader-a">A</span>';
       document.body.appendChild(loader);
       loader.getBoundingClientRect();   /* start from transparent */
     }

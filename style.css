@@ -433,7 +433,21 @@ footer { padding: 60px var(--pad-x) 64px; }
   justify-content: center;
   transition: opacity 0.6s ease;
 }
-.page-loader .loader-cursor { margin: 0; }
+/* the logo's A, jumping a quarter turn at a time: upright → 90° → upside down (Ɐ) → 270° */
+.loader-a {
+  display: inline-block;
+  font-size: clamp(56px, 8vw, 110px);
+  font-weight: 400;
+  line-height: 1;
+  color: var(--fg);
+  transform-origin: 50% 55%;
+  animation: aTurn 1s steps(4) infinite;
+}
+@keyframes aTurn {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+@media (prefers-reduced-motion: reduce) { .loader-a { animation: none; } }
 .page-loader.is-hidden { opacity: 0; pointer-events: none; }
 .page-loader.is-gone   { display: none; }
 
