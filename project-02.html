@@ -10,10 +10,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=20261208b" />
-  <link rel="stylesheet" href="project.css?v=20261208b" />
+  <link rel="stylesheet" href="style.css?v=20261208c" />
+  <link rel="stylesheet" href="project.css?v=20261208c" />
 </head>
 <body>
+  <!-- Page loader: black screen with a blinking cursor, fades out once the page is ready -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true"><span class="loader-cursor">|</span></div>
 
   <div class="mobile-menu" id="mobileMenu">
     <button class="close-btn" id="closeMenu">✕</button>
@@ -36,7 +38,7 @@
 
   <main class="project-main">
 
-    <div class="project-hero reveal">
+    <div class="project-hero">
       <div class="project-hero-left">
         <h1 class="project-title">Photography Portfolio</h1>
         <p class="project-subtitle">Designed and developed a professional photography portfolio website for Emil Amriev - a professional fashion and commercial photographer based in Almaty.</p>
@@ -56,6 +58,9 @@
         </div>
       </div>
     </div>
+
+    <!-- content slides up over the header as you scroll -->
+    <div class="project-body">
 
     <!-- Emil's live site, embedded in a browser frame.
          The merged screenshot below is the backup: it shows until the live
@@ -87,6 +92,7 @@
       <button class="btn-back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">back to top</button>
     </div>
 
+    </div><!-- /project-body -->
   </main>
 
   <footer id="contact">
@@ -104,8 +110,8 @@
     <div class="footer-copy">© 2026 Diana Amriyeva. All rights reserved.</div>
   </footer>
 
-  <script src="project.js?v=20261208b"></script>
+  <script src="project.js?v=20261208c"></script>
 
-  <script src="nav.js?v=20261208b"></script>
+  <script src="nav.js?v=20261208c"></script>
 </body>
 </html>
