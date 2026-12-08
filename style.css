@@ -79,13 +79,24 @@ nav {
   align-items: center;
   justify-content: space-between;
   padding: 24px var(--pad-x);
-  transition: backdrop-filter 0.3s ease, -webkit-backdrop-filter 0.3s ease;
 }
-/* once you scroll: no colour, just blur whatever passes underneath */
-nav.nav-scrolled {
-  -webkit-backdrop-filter: blur(14px);
-  backdrop-filter: blur(14px);
+/* once you scroll: no colour, just a soft blur of whatever passes underneath.
+   It lives on a layer that reaches a little below the bar and fades out
+   towards the bottom, so there's no hard edge.                          */
+nav::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 -36px;
+  z-index: -1;
+  pointer-events: none;
+  -webkit-backdrop-filter: blur(7px);
+  backdrop-filter: blur(7px);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 45%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 45%, transparent 100%);
+  opacity: 0;
+  transition: opacity 0.35s ease;
 }
+nav.nav-scrolled::before { opacity: 1; }
 
 .logo {
   display: flex;
