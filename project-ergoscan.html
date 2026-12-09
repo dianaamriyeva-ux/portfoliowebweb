@@ -44,9 +44,9 @@
     <div class="project-hero">
       <div class="project-hero-left">
         <h1 class="project-title">ErgoScan</h1>
-        <p class="project-subtitle">Creating, designing and developing an app that helps to analyze and improve workspace ergonomics.<br /><br />
-        ErgoScan is an iOS app that measures your workspace with AR and analyzes it with AI, so you can fix your setup yourself. No expert, no cost.</p>
-        <a href="#beta" class="btn-beta">Try the beta version of the app <span aria-hidden="true">↓</span></a>
+        <p class="project-subtitle"> • RGD Student Awards 2026 • Honorable Mention in UX Design • <br /><br />
+        ErgoScan is an iOS app that measures your workspace with AR, analyzes it with AI, and gives you feedback and guidance so you can instantly fix your workspace ergonomics yourself.</p>
+        <a href="#beta" class="btn-beta">TRY ERGOSCAN BETA VERSION<span aria-hidden="true">↓</span></a>
       </div>
       <!-- Role, Year, Team: one column on desktop; on phones Role sits left, Year + Team right -->
       <div class="project-meta project-meta--stack">
@@ -83,77 +83,57 @@
     </div>
 
     <!-- ── 01 THE PROBLEM ── -->
+
     <section class="project-section case-split reveal">
       <div class="case-intro">
-        <h2 class="project-section-label">Project Background</h2>
+        <h2 class="project-section-label">The Problem</h2>
       </div>
-      <p class="project-body-text">Many people spend 8+ hours a day at their desk. Without realizing it, they adjust to their setup, slouching a little more, straining a little further. The damage adds up.</p>
+      <p class="project-body-text">Most people don't know their desk is hurting them. They spend 8+ hours a day at their desk. Without realizing it, they adjust to their setup, slouching a little more, straining a little further. The damage adds up.</p>
     </section>
 
     <section class="project-section reveal">
-      <h2 class="project-section-label">The Problem</h2>
       <ol class="barrier-grid">
-        <li class="barrier">
+        <li class="process-step">
           <span class="barrier-num">01</span>
+          <h3 class="process-title">Can't see the problem</h3>
           <p>People know bad posture is harmful, but can't identify what's wrong with their own setup.</p>
         </li>
-        <li class="barrier">
+        <li class="process-step">
           <span class="barrier-num">02</span>
+          <h3 class="process-title">No clear first step</h3>
           <p>Even when people want to fix it, they don't know where to start.</p>
         </li>
-        <li class="barrier">
+        <li class="process-step">
           <span class="barrier-num">03</span>
-          <p>Professional assessments exist, but are too costly and inconvenient for everyday use.</p>
+          <h3 class="process-title">Experts cost too much</h3>
+          <p>Professional assessments exist, but they're too expensive and inconvenient for everyday use.</p>
         </li>
-      </ol>
+        </ol>
     </section>
 
     <!-- ── 02 THE APPROACH ── -->
-    <section class="project-section case-split reveal">
-      <div class="case-intro">
-        <h2 class="project-section-label">Process</h2>
-      </div>
-      <p class="project-body-text">ErgoScan measures the workspace with AR and analyzes it with AI. The whole flow is built around one idea: give people a clear answer about their own setup and the next step to fix it, without an expert and without cost.</p>
-    </section>
-
-    <section class="project-section process-section reveal">
-      <ol class="process-grid">
-        <li class="process-step">
-          <span class="barrier-num">01</span>
-          <h3 class="process-title">Concept &amp; UX flow</h3>
-          <p>We set the flow first: measure, AI analysis, history. Then ergonomic research told us what to measure and what a good setup looks like, and we added a quick assessment step.</p>
-        </li>
-        <li class="process-step">
-          <span class="barrier-num">02</span>
-          <h3 class="process-title">Lo-fi &amp; design system</h3>
-          <p>Lo-fi sketches first, then a design system to build the prototype on, and we kept refining it through testing.</p>
-        </li>
-        <li class="process-step">
-          <span class="barrier-num">03</span>
-          <h3 class="process-title">Building it</h3>
-          <p>The front end was built in Xcode with SwiftUI and ARKit, with Claude helping on the code.</p>
-        </li>
-        <li class="process-step">
-          <span class="barrier-num">04</span>
-          <h3 class="process-title">User testing</h3>
-          <p>Two rounds: classmates at an in-class showcase, then our year-end show, where about 20 visitors tried the app and 5 of them filled out a survey.</p>
-        </li>
-        <li class="process-step">
-          <span class="barrier-num">05</span>
-          <h3 class="process-title">Iterations</h3>
-          <p>After conducting the user testing, we were able to define the main errors and other weak points that we need to work on. So we did multiple rounds of iterations to perfect the design and the user experience.</p>
-        </li>
-      </ol>
-    </section>
 
     <section class="project-section reveal">
-      <p class="case-step">User Flow</p>
-      <div class="project-image project-image--light">
-        <img src="img/project-1/third.png" alt="UX flow diagram: measure workspace, three AR measurement steps, quick assessment, AI ergonomic analysis, and saving results to history" loading="lazy">
+      <div class="case-split">
+        <div class="case-intro">
+          <h2 class="project-section-label">The Approach</h2>
+        </div>
+        <p class="project-body-text">The solution is built around one idea: give people a clear answer about their own setup and the next step to fix it, without an expert and without cost.</p>
+      </div>
+      <div class="screen-row screen-row--2">
+        <figure class="screen">
+          <div class="phone-frame"><video src="img/ergoscan/measuring.mp4?v=2" poster="img/ergoscan/measuring-poster.png" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording: aiming the crosshair on the full-screen camera and tapping + to place measurement points"></video></div>
+          <figcaption class="screen-label">Measure Workspace</figcaption>
+        </figure>
+        <figure class="screen">
+          <div class="phone-frame"><video src="img/ergoscan/analysis.mp4?v=2" poster="img/ergoscan/analysis-poster.png" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording of the redesigned analysis: score, then one card per measurement with the problem, a fix and why it matters"></video></div>
+          <figcaption class="screen-label">Get Feedback</figcaption>
+        </figure>
       </div>
     </section>
 
     <!-- ── 03 MEASURING WITH AR ── -->
+
     <section class="project-section reveal">
       <div class="case-split">
         <div class="case-intro">
@@ -163,33 +143,99 @@
       </div>
       <div class="screen-row screen-row--6">
         <figure class="screen">
-          <div class="phone-frame"><img src="img/ergoscan/flow-1.webp" alt="Measure Workspace start screen: live camera view of the desk with “Surface Detected”" loading="lazy"></div>
+          <div class="phone-frame"><img src="img/ergoscan/flow-1.png" alt="Measure Workspace start screen: live camera view of the desk with “Surface Detected”" loading="lazy"></div>
           <figcaption class="screen-label">Start</figcaption>
         </figure>
         <figure class="screen">
-          <div class="phone-frame"><img src="img/ergoscan/flow-2.webp" alt="Step 1, Screen Height: aiming the crosshair at the top edge of the screen" loading="lazy"></div>
+          <div class="phone-frame"><img src="img/ergoscan/flow-2.png" alt="Step 1, Screen Height: aiming the crosshair at the top edge of the screen" loading="lazy"></div>
           <figcaption class="screen-label">Step 1 · Screen Height</figcaption>
         </figure>
         <figure class="screen">
-          <div class="phone-frame"><img src="img/ergoscan/flow-3.webp" alt="Step 2, Eye Level: aiming straight ahead at eye level" loading="lazy"></div>
+          <div class="phone-frame"><img src="img/ergoscan/flow-3.png" alt="Step 2, Eye Level: aiming straight ahead at eye level" loading="lazy"></div>
           <figcaption class="screen-label">Step 2 · Eye Level</figcaption>
         </figure>
         <figure class="screen">
-          <div class="phone-frame"><img src="img/ergoscan/flow-4.webp" alt="Step 3, Monitor Distance: measuring from the monitor base to the front edge of the desk" loading="lazy"></div>
+          <div class="phone-frame"><img src="img/ergoscan/flow-4.png" alt="Step 3, Monitor Distance: measuring from the monitor base to the front edge of the desk" loading="lazy"></div>
           <figcaption class="screen-label">Step 3 · Monitor Distance</figcaption>
         </figure>
         <figure class="screen">
-          <div class="phone-frame"><img src="img/ergoscan/flow-5.webp" alt="Step 4, Keyboard Position: measuring from the keyboard to the desk edge" loading="lazy"></div>
+          <div class="phone-frame"><img src="img/ergoscan/flow-5.png" alt="Step 4, Keyboard Position: measuring from the keyboard to the desk edge" loading="lazy"></div>
           <figcaption class="screen-label">Step 4 · Keyboard Position</figcaption>
         </figure>
         <figure class="screen">
-          <div class="phone-frame"><img src="img/ergoscan/flow-6.webp" alt="Quick Assessment: questions about wrist position while typing and using the mouse" loading="lazy"></div>
+          <div class="phone-frame"><img src="img/ergoscan/flow-6.png" alt="Quick Assessment: questions about wrist position while typing and using the mouse" loading="lazy"></div>
           <figcaption class="screen-label">Quick Assessment</figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- ── 04 ITERATION: MEASUREMENT ── -->
+    <!-- ── 04 THE RESULT ── -->
+
+    <section class="project-section reveal">
+      <div class="case-split">
+        <div class="case-intro">
+          <h2 class="project-section-label">Know what's wrong. Watch yourself improve.</h2>
+        </div>
+        <p class="project-body-text">Every scan ends with a score, a short list of what to fix first and what is already working. Saved results build a history, so each change to the desk shows up as a better score.</p>
+      </div>
+      <div class="screen-row screen-row--3">
+        <figure class="screen">
+          <div class="phone-frame"><img src="img/ergoscan/result-score.png" alt="Analysis Complete: score of 56, Poor setup, with Viewing Height and Monitor Distance under Needs Improvement" loading="lazy"></div>
+          <figcaption class="screen-label">Score & Needs Improvement</figcaption>
+        </figure>
+        <figure class="screen">
+          <div class="phone-frame"><img src="img/ergoscan/result-saved.png" alt="Analysis saved confirmation sheet with a View in History button" loading="lazy"></div>
+          <figcaption class="screen-label">Analysis Saved</figcaption>
+        </figure>
+        <figure class="screen">
+          <div class="phone-frame"><img src="img/ergoscan/result-history.png" alt="History screen listing past scans with colour-coded scores: 56, 78, 75, 82 and 73" loading="lazy"></div>
+          <figcaption class="screen-label">Analysis History</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ── 05 THE PROCESS ── -->
+
+    <section class="project-section process-section reveal">
+      <h2 class="project-section-label">The Process</h2>
+      <ol class="process-grid">
+        <li class="process-step">
+          <span class="barrier-num">01</span>
+          <h3 class="process-title">Concept & UX flow</h3>
+          <p>We set the flow first: measure, AI analysis, history. Then ergonomic research told us what to measure and what a good setup looks like, and we added a quick assessment step.</p>
+        </li>
+        <li class="process-step">
+          <span class="barrier-num">02</span>
+          <h3 class="process-title">Lo-fi & design system</h3>
+          <p>Lo-fi sketches first, then a design system to build the prototype on, and we kept refining it through testing.</p>
+        </li>
+        <li class="process-step">
+          <span class="barrier-num">03</span>
+          <h3 class="process-title">Building it</h3>
+          <p>The front end was built in Xcode with SwiftUI and ARKit, with Claude assisting us on the side.</p>
+        </li>
+        <li class="process-step">
+          <span class="barrier-num">04</span>
+          <h3 class="process-title">User testing</h3>
+          <p>Two rounds: classmates at an in-class showcase, then our year-end show, where about 20 visitors tried the app and 5 of them filled out a survey.</p>
+        </li>
+        <li class="process-step">
+          <span class="barrier-num">05</span>
+          <h3 class="process-title">Iterating</h3>
+          <p>After conducting the user testing, we were able to define the main errors and other weak points that need to be worked on. We did multiple rounds of iterations to perfect the design and the user experience.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="project-section reveal">
+      <p class="project-section-label">User Flow</p>
+      <div class="project-image project-image--light">
+        <img src="img/ergoscan/uxflow.jpg" alt="UX flow diagram: measure workspace, three AR measurement steps, quick assessment, AI ergonomic analysis, and saving results to history" loading="lazy">
+      </div>
+    </section>
+
+
+    <!-- ── 06 ITERATION: MEASUREMENT ── -->
     <section class="project-section reveal">
       <div class="case-split">
         <div class="case-intro">
@@ -214,7 +260,7 @@
           <div class="screen-row">
         <figure class="screen screen--video">
           <div class="phone-frame">
-            <video src="img/ergoscan/measuring.mp4?v=2" poster="img/ergoscan/measuring-poster.jpg?v=2" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording: aiming the crosshair on the full-screen camera and tapping + to place measurement points"></video>
+            <video src="img/ergoscan/measuring.mp4?v=2" poster="img/ergoscan/measuring-poster.png" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording: aiming the crosshair on the full-screen camera and tapping + to place measurement points"></video>
           </div>
         </figure>
           </div>
@@ -223,7 +269,7 @@
       </div>
     </section>
 
-    <!-- ── 05 ITERATION: ANALYSIS ── -->
+    <!-- ── 07 ITERATION: ANALYSIS ── -->
     <section class="project-section reveal">
       <div class="case-split">
         <div class="case-intro">
@@ -248,7 +294,7 @@
           <div class="screen-row">
         <figure class="screen screen--video">
           <div class="phone-frame">
-            <video src="img/ergoscan/analysis.mp4?v=2" poster="img/ergoscan/analysis-poster.jpg?v=2" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording of the redesigned analysis: score, then one card per measurement with the problem, a fix and why it matters"></video>
+            <video src="img/ergoscan/analysis.mp4?v=2" poster="img/ergoscan/analysis-poster.png" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording of the redesigned analysis: score, then one card per measurement with the problem, a fix and why it matters"></video>
           </div>
         </figure>
           </div>
@@ -256,30 +302,6 @@
         </div>
       </div>
       <p class="project-body-text case-outcome">Replaced brand colours with semantic colour: green, yellow, and red map directly to good, fair, and poor. Results are grouped into Needs Improvement and Good Setup. Qualitative labels replace raw numbers. Good states show only a short confirmation. Detail appears only where action is needed.</p>
-    </section>
-
-    <!-- ── 06 THE RESULT ── -->
-    <section class="project-section reveal">
-      <div class="case-split">
-        <div class="case-intro">
-          <h2 class="project-section-label">Know what's wrong. Watch yourself improve.</h2>
-        </div>
-        <p class="project-body-text">Every scan ends with a score, a short list of what to fix first and what is already working. Saved results build a history, so each change to the desk shows up as a better score.</p>
-      </div>
-      <div class="screen-row screen-row--3">
-        <figure class="screen">
-          <div class="phone-frame"><img src="img/ergoscan/result-score.webp?v=2" alt="Analysis Complete: score of 56, Poor setup, with Viewing Height and Monitor Distance under Needs Improvement" loading="lazy"></div>
-          <figcaption class="screen-label">Score &amp; Needs Improvement</figcaption>
-        </figure>
-        <figure class="screen">
-          <div class="phone-frame"><img src="img/ergoscan/result-saved.webp?v=2" alt="Analysis saved confirmation sheet with a View in History button" loading="lazy"></div>
-          <figcaption class="screen-label">Analysis Saved</figcaption>
-        </figure>
-        <figure class="screen">
-          <div class="phone-frame"><img src="img/ergoscan/result-history.webp?v=2" alt="History screen listing past scans with colour-coded scores: 56, 78, 75, 82 and 73" loading="lazy"></div>
-          <figcaption class="screen-label">Analysis History</figcaption>
-        </figure>
-      </div>
     </section>
 
     <!-- ── REFLECTION ── -->
