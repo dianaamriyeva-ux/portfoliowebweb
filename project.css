@@ -177,7 +177,6 @@ nav { background: #000; }
   font-size: 12px;
   font-weight: 300;
   opacity: 0.35;
-  letter-spacing: 0.06em;
   margin-top: 10px;
 }
 
@@ -281,6 +280,7 @@ nav { background: #000; }
 .process-grid {
   list-style: none;
   display: grid;
+  justify-content: center;
   grid-template-columns: repeat(5, 1fr);
   gap: 16px;
   margin: 0; padding: 0;
@@ -318,10 +318,11 @@ nav { background: #000; }
 
 /* three barriers */
 .barrier-grid {
-  list-style: none;
+ list-style: none;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+  gap: 16px;
+  margin: 0; padding: 0;
 }
 .barrier {
   border: 1px solid #1f1f1f;
@@ -419,9 +420,8 @@ nav { background: #000; }
 .compare--even { grid-template-columns: 1fr auto 1fr; }
 .compare-col { display: flex; flex-direction: column; gap: 28px; }
 .compare-tag {
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 500;
-  letter-spacing: 0.22em;
   text-transform: uppercase;
   text-align: center;
   opacity: 0.5;
@@ -443,7 +443,6 @@ nav { background: #000; }
 .compare-notes li {
   font-size: 12px;
   font-weight: 300;
-  letter-spacing: 0.03em;
   padding: 7px 14px;
   border-radius: 999px;
   border: 1px solid rgba(139, 140, 246, 0.45);
@@ -487,14 +486,12 @@ nav { background: #000; }
 .stitch-num {
   display: block;
   font-size: 13px;
-  letter-spacing: 0.04em;
   margin-bottom: 10px;
 }
 .stitch-note strong {
   display: block;
   font-weight: 500;
   font-size: 15px;
-  letter-spacing: 0.04em;
   margin-bottom: 6px;
 }
 
