@@ -86,13 +86,18 @@ nav {
 nav::before {
   content: '';
   position: absolute;
-  inset: 0 0 -36px;
+  inset: 0 0 -70px;
   z-index: -1;
   pointer-events: none;
-  -webkit-backdrop-filter: blur(7px);
-  backdrop-filter: blur(7px);
-  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 45%, transparent 100%);
-  mask-image: linear-gradient(to bottom, #000 0%, #000 45%, transparent 100%);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  /* eased fade: many stops so the blur dissolves with no visible band */
+  --fade: linear-gradient(to bottom,
+    rgba(0,0,0,1) 0%, rgba(0,0,0,0.98) 25%, rgba(0,0,0,0.92) 35%,
+    rgba(0,0,0,0.8) 45%, rgba(0,0,0,0.64) 55%, rgba(0,0,0,0.46) 65%,
+    rgba(0,0,0,0.28) 75%, rgba(0,0,0,0.13) 85%, rgba(0,0,0,0.04) 93%, rgba(0,0,0,0) 100%);
+  -webkit-mask-image: var(--fade);
+  mask-image: var(--fade);
   opacity: 0;
   transition: opacity 0.35s ease;
 }

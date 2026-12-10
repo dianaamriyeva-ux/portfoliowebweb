@@ -128,3 +128,44 @@
 
   new ResizeObserver(() => { if (wrap.classList.contains('is-live')) fit(); }).observe(view);
 })();
+
+
+
+/* ── Case-study progress bar (ErgoScan) ──
+   Highlights the section you're reading, fills the line up to it, and
+   shows only between The Problem and the end of Feedback.            */
+(function () {
+  const bar = document.querySelector('.case-progress');
+  if (!bar) return;
+  const links = [...bar.querySelectorAll('a')];
+  const secs  = links.map(a => document.getElementById(a.getAttribute('href').slice(1)));
+  const ol = bar.querySelector('ol');
+  let ticking = false;
+
+  function update() {
+    ticking = false;
+    const line = innerHeight * 0.4;                 /* reading line */
+    const first = secs[0].getBoundingClientRect();
+    const last  = secs[secs.length - 1].getBoundingClientRect();
+    bar.classList.toggle('is-on', first.top < innerHeight * 0.6 && last.bottom > innerHeight * 0.3);
+
+    let cur = 0;
+    secs.forEach((s, i) => { if (s.getBoundingClientRect().top <= line) cur = i; });
+    links.forEach((a, i) => {
+      a.parentElement.classList.toggle('is-current', i === cur);
+      a.parentElement.classList.toggle('is-done', i < cur);
+    });
+    /* fill to the current dot, plus how far into that section you are */
+    const r = secs[cur].getBoundingClientRect();
+    const frac = Math.min(Math.max((line - r.top) / r.height, 0), 1);
+    const dots = links.map(a => a.querySelector('.pg-dot'));
+    const top0 = dots[0].getBoundingClientRect().top;
+    const yCur = dots[cur].getBoundingClientRect().top - top0;
+    const yNext = cur < dots.length - 1 ? dots[cur + 1].getBoundingClientRect().top - top0 : yCur;
+    ol.style.setProperty('--pg-fill', (yCur + (yNext - yCur) * frac) + 'px');
+  }
+  const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+  addEventListener('scroll', onScroll, { passive: true });
+  addEventListener('resize', onScroll);
+  update();
+})();

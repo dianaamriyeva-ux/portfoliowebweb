@@ -10,8 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=20261209b" />
-  <link rel="stylesheet" href="project.css?v=20261209b" />
+  <link rel="stylesheet" href="style.css?v=20261210" />
+  <link rel="stylesheet" href="project.css?v=20261210" />
 </head>
 <body>
   <!-- Page loader: black screen with the logo's A turning a quarter at a time, fades out once the page is ready -->
@@ -37,6 +37,21 @@
       <span></span><span></span><span></span>
     </button>
   </nav>
+
+  <!-- Case-study progress: one dot per section, click to jump (desktop only) -->
+  <aside class="case-progress" aria-label="Case study sections">
+    <ol>
+      <li><a href="#problem"><span class="pg-label">The Problem</span><span class="pg-dot"></span></a></li>
+      <li><a href="#approach"><span class="pg-label">The Approach</span><span class="pg-dot"></span></a></li>
+      <li><a href="#measuring"><span class="pg-label">Measuring with AR</span><span class="pg-dot"></span></a></li>
+      <li><a href="#results"><span class="pg-label">Results</span><span class="pg-dot"></span></a></li>
+      <li><a href="#process"><span class="pg-label">The Process</span><span class="pg-dot"></span></a></li>
+      <li><a href="#user-flow"><span class="pg-label">User Flow</span><span class="pg-dot"></span></a></li>
+      <li><a href="#iterations"><span class="pg-label">Iterations</span><span class="pg-dot"></span></a></li>
+      <li><a href="#report"><span class="pg-label">Ergonomic Report</span><span class="pg-dot"></span></a></li>
+      <li><a href="#feedback"><span class="pg-label">Feedback</span><span class="pg-dot"></span></a></li>
+    </ol>
+  </aside>
 
   <main class="project-main case-study">
 
@@ -84,7 +99,7 @@
 
     <!-- ── 01 THE PROBLEM ── -->
 
-    <section class="project-section case-split reveal">
+    <section id="problem" data-progress="The Problem" class="project-section case-split reveal">
       <div class="case-intro">
         <h2 class="project-section-label">The Problem</h2>
       </div>
@@ -113,7 +128,7 @@
 
     <!-- ── 02 THE APPROACH ── -->
 
-    <section class="project-section reveal">
+    <section id="approach" data-progress="The Approach" class="project-section reveal">
       <div class="case-split">
         <div class="case-intro">
           <h2 class="project-section-label">The Approach</h2>
@@ -134,7 +149,7 @@
 
     <!-- ── 03 MEASURING WITH AR ── -->
 
-    <section class="project-section reveal">
+    <section id="measuring" data-progress="Measuring with AR" class="project-section reveal">
       <div class="case-split">
         <div class="case-intro">
           <h2 class="project-section-label">Measuring with AR</h2>
@@ -171,7 +186,7 @@
 
     <!-- ── 04 THE RESULT ── -->
 
-    <section class="project-section reveal">
+    <section id="results" data-progress="Results" class="project-section reveal">
       <div class="case-split">
         <div class="case-intro">
           <h2 class="project-section-label">Know what's wrong. Watch yourself improve.</h2>
@@ -196,7 +211,7 @@
 
     <!-- ── 05 THE PROCESS ── -->
 
-    <section class="project-section process-section reveal">
+    <section id="process" data-progress="The Process" class="project-section process-section reveal">
       <h2 class="project-section-label">The Process</h2>
       <ol class="process-grid">
         <li class="process-step">
@@ -227,7 +242,7 @@
       </ol>
     </section>
 
-    <section class="project-section reveal">
+    <section id="user-flow" data-progress="User Flow" class="project-section reveal">
       <p class="project-section-label">User Flow</p>
       <div class="project-image project-image--light">
         <img src="img/ergoscan/uxflow.jpg" alt="UX flow diagram: measure workspace, three AR measurement steps, quick assessment, AI ergonomic analysis, and saving results to history" loading="lazy">
@@ -236,7 +251,7 @@
 
 
     <!-- ── 06 ITERATION: MEASUREMENT ── -->
-    <section class="project-section reveal">
+    <section id="iterations" data-progress="Iterations" class="project-section reveal">
       <div class="case-split">
         <div class="case-intro">
           <h2 class="project-section-label">Iterations</h2>
@@ -270,7 +285,7 @@
     </section>
 
     <!-- ── 07 ITERATION: ANALYSIS ── -->
-    <section class="project-section reveal">
+    <section id="report" data-progress="Ergonomic Report" class="project-section reveal">
       <div class="case-split">
         <div class="case-intro">
           <h2 class="project-section-label">Ergonomic Report</h2>
@@ -305,7 +320,7 @@
     </section>
 
     <!-- ── REFLECTION ── -->
-    <section class="project-section reveal">
+    <section id="feedback" data-progress="Feedback" class="project-section reveal">
       <h2 class="project-section-label">Feedback</h2>
       <figure class="feedback">
         <img class="feedback-logo" src="img/ergoscan/ergoscan-logo.webp" alt="ErgoScan app icon" width="72" height="72" loading="lazy">
@@ -356,8 +371,8 @@
     <div class="footer-copy">© 2026 Diana Amriyeva.</div>
   </footer>
 
-  <script src="project.js?v=20261209b"></script>
+  <script src="project.js?v=20261210"></script>
 
-  <script src="nav.js?v=20261209b"></script>
+  <script src="nav.js?v=20261210"></script>
 </body>
 </html>
