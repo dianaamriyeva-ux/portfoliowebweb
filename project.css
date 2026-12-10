@@ -640,6 +640,66 @@ nav { background: #000; }
 .stitch.is-live .stitch-notes { display: flex; flex-direction: column; gap: 26px; }
 .stitch.is-live .stitch-note { position: static; }
 
+/* ── CASE-STUDY PROGRESS (right side) ── */
+[data-progress] { scroll-margin-top: 110px; }
+.case-progress {
+  position: fixed;
+  right: 28px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 50;
+  padding: 0;
+  background: none;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+.case-progress.is-on { opacity: 1; pointer-events: auto; }
+.case-progress ol { list-style: none; margin: 0; padding: 0; position: relative; display: flex; flex-direction: column; gap: 18px; }
+/* the track, and the part already read */
+.case-progress ol::before,
+.case-progress ol::after {
+  content: '';
+  position: absolute;
+  right: 3px;
+  top: 6px;
+  width: 1px;
+  background: #2a2a2a;
+  height: calc(100% - 12px);
+}
+.case-progress ol::after { background: var(--ergo); height: var(--pg-fill, 0px); transition: height 0.2s linear; }
+.case-progress a {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--fg);
+}
+.pg-dot {
+  position: relative;
+  z-index: 1;
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: #000;
+  border: 1px solid #555;
+  flex-shrink: 0;
+  transition: background 0.25s, border-color 0.25s, transform 0.25s;
+}
+.pg-label {
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  opacity: 0.35;
+  transition: opacity 0.25s;
+}
+.case-progress li.is-done .pg-dot { background: var(--ergo); border-color: var(--ergo); }
+.case-progress li.is-current .pg-dot { background: var(--ergo); border-color: var(--ergo); transform: scale(1.5); }
+.case-progress li.is-current .pg-label { opacity: 1; }
+.case-progress a:hover .pg-label { opacity: 0.85; }
+/* only where there's room beside the content */
+@media (max-width: 1279px) { .case-progress { display: none; } }
+
 /* ── BOTTOM NAV ── */
 .project-bottom-nav {
   display: flex;
