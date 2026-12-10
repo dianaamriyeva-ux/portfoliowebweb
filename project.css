@@ -372,6 +372,21 @@ nav { background: #000; }
 }
 .screen-row--3 { gap: clamp(16px, 5vw, 80px); }
 .screen-row--6 { gap: clamp(10px, 1.6vw, 28px); }
+/* six steps: if they don't fit the column, scroll sideways instead of spilling out.
+   auto margins keep them centred when they do fit. */
+.progress-zone .screen-row--6 {
+  justify-content: flex-start;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  padding-bottom: 14px;
+  scrollbar-width: thin;
+  scrollbar-color: #333 transparent;
+}
+.progress-zone .screen-row--6 .screen { scroll-snap-align: start; }
+.progress-zone .screen-row--6 .screen:first-child { margin-left: auto; }
+.progress-zone .screen-row--6 .screen:last-child  { margin-right: auto; }
+.progress-zone .screen-row--6::-webkit-scrollbar { height: 4px; }
+.progress-zone .screen-row--6::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
 
 /* includes the magnifier bubble: the phone itself is 80.2% of this image,
    so widen the figure until the phone matches the others            */

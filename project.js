@@ -147,7 +147,9 @@
     const line = innerHeight * 0.4;                 /* reading line */
     const first = secs[0].getBoundingClientRect();
     const last  = secs[secs.length - 1].getBoundingClientRect();
-    bar.classList.toggle('is-on', first.top < innerHeight * 0.6 && last.bottom > innerHeight * 0.3);
+    const zone = document.querySelector('.progress-zone');
+    const zEnd = zone ? zone.getBoundingClientRect().bottom : last.bottom;
+    bar.classList.toggle('is-on', first.top < innerHeight * 0.6 && zEnd > innerHeight * 0.3);
 
     let cur = 0;
     secs.forEach((s, i) => { if (s.getBoundingClientRect().top <= line) cur = i; });
