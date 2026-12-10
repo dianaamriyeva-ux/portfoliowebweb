@@ -147,7 +147,9 @@
     const line = innerHeight * 0.4;                 /* reading line */
     const first = secs[0].getBoundingClientRect();
     const last  = secs[secs.length - 1].getBoundingClientRect();
-    bar.classList.toggle('is-on', first.top < innerHeight * 0.6 && last.bottom > innerHeight * 0.3);
+    const zone = document.querySelector('.progress-zone');
+    const zEnd = zone ? zone.getBoundingClientRect().bottom : last.bottom;
+    bar.classList.toggle('is-on', first.top < innerHeight * 0.6 && zEnd > innerHeight * 0.3);
 
     let cur = 0;
     secs.forEach((s, i) => { if (s.getBoundingClientRect().top <= line) cur = i; });
@@ -168,4 +170,21 @@
   addEventListener('scroll', onScroll, { passive: true });
   addEventListener('resize', onScroll);
   update();
+})();
+
+
+
+/* ── Scrolling screen row: fade the side that has more to see ── */
+(function () {
+  const row = document.querySelector('.progress-zone .screen-row--6');
+  if (!row) return;
+  function set() {
+    const max = row.scrollWidth - row.clientWidth;
+    row.classList.toggle('fade-l', max > 2 && row.scrollLeft > 2);
+    row.classList.toggle('fade-r', max > 2 && row.scrollLeft < max - 2);
+  }
+  row.addEventListener('scroll', set, { passive: true });
+  addEventListener('resize', set);
+  addEventListener('load', set);
+  set();
 })();
