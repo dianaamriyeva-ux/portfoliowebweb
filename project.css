@@ -385,6 +385,10 @@ nav { background: #000; }
 .progress-zone .screen-row--6 .screen { scroll-snap-align: start; }
 .progress-zone .screen-row--6 .screen:first-child { margin-left: auto; }
 .progress-zone .screen-row--6 .screen:last-child  { margin-right: auto; }
+/* soft fade on whichever side has more screens (set by project.js) */
+.progress-zone .screen-row--6.fade-r { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 110px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 110px), transparent); }
+.progress-zone .screen-row--6.fade-l { -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 110px), transparent); mask-image: linear-gradient(to left, #000 calc(100% - 110px), transparent); }
+.progress-zone .screen-row--6.fade-l.fade-r { -webkit-mask-image: linear-gradient(to right, transparent, #000 110px, #000 calc(100% - 110px), transparent); mask-image: linear-gradient(to right, transparent, #000 110px, #000 calc(100% - 110px), transparent); }
 .progress-zone .screen-row--6::-webkit-scrollbar { height: 4px; }
 .progress-zone .screen-row--6::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
 

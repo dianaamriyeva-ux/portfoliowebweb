@@ -171,3 +171,20 @@
   addEventListener('resize', onScroll);
   update();
 })();
+
+
+
+/* ── Scrolling screen row: fade the side that has more to see ── */
+(function () {
+  const row = document.querySelector('.progress-zone .screen-row--6');
+  if (!row) return;
+  function set() {
+    const max = row.scrollWidth - row.clientWidth;
+    row.classList.toggle('fade-l', max > 2 && row.scrollLeft > 2);
+    row.classList.toggle('fade-r', max > 2 && row.scrollLeft < max - 2);
+  }
+  row.addEventListener('scroll', set, { passive: true });
+  addEventListener('resize', set);
+  addEventListener('load', set);
+  set();
+})();
