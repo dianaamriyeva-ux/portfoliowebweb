@@ -699,6 +699,10 @@ nav { background: #000; }
 .case-progress a:hover .pg-label { opacity: 0.85; }
 /* only where there's room beside the content */
 @media (max-width: 1279px) { .case-progress { display: none; } }
+/* its own column: on wide screens the case study stops short of the bar */
+@media (min-width: 1280px) {
+  .project-main.case-study { padding-right: calc(var(--pad-x) + 230px); }
+}
 
 /* ── BOTTOM NAV ── */
 .project-bottom-nav {
